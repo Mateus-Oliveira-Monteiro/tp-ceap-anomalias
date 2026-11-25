@@ -1,0 +1,15 @@
+{
+  "Isolation Forest": {
+    "n_estimators": 300,
+    "max_samples": 16384,
+    "max_features": 0.5
+  },
+  "LOF": {
+    "n_neighbors": 200,
+    "metric": "manhattan"
+  },
+  "One-Class SVM": {
+    "nu": 0.1,
+    "gamma": 1.0
+  }
+}

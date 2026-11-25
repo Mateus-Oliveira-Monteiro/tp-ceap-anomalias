@@ -1,0 +1,32 @@
+{
+  "best_model": "Isolation Forest",
+  "negocio": {
+    "Isolation Forest": {
+      "docs_top1": 1746,
+      "valor_top1_mi": 13.42,
+      "glosa_rel_capturada_pct": 14.54
+    },
+    "LOF": {
+      "docs_top1": 1746,
+      "valor_top1_mi": 0.47,
+      "glosa_rel_capturada_pct": 0.19
+    },
+    "One-Class SVM": {
+      "docs_top1": 1746,
+      "valor_top1_mi": 9.78,
+      "glosa_rel_capturada_pct": 10.42
+    },
+    "Ensemble": {
+      "docs_top1": 1746,
+      "valor_top1_mi": 8.13,
+      "glosa_rel_capturada_pct": 8.2
+    },
+    "Regra z-score": {
+      "docs_top1": 1746,
+      "valor_top1_mi": 4.6,
+      "glosa_rel_capturada_pct": 6.13
+    }
+  },
+  "n_teste": 174669,
+  "total_valor_mi": 215.2
+}

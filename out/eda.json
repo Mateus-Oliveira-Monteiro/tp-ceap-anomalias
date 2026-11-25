@@ -1,0 +1,103 @@
+{
+  "limpeza": {
+    "2023": {
+      "inicial": 232762,
+      "sem_liderancas": 231824,
+      "sem_sigepa": 175641,
+      "valor_positivo": 175541
+    },
+    "2024": {
+      "inicial": 232926,
+      "sem_liderancas": 232022,
+      "sem_sigepa": 174716,
+      "valor_positivo": 174669
+    }
+  },
+  "negativos_2024_por_categoria": {
+    "PASSAGEM AÉREA - SIGEPA": 10840,
+    "PASSAGEM AÉREA - RPA": 47
+  },
+  "sigepa_2024": {
+    "linhas": 57307,
+    "com_glosa": 0
+  },
+  "n_deputados": {
+    "2023": 786,
+    "2024": 579
+  },
+  "n_fornecedores": {
+    "2023": 21771,
+    "2024": 22379
+  },
+  "valor_total_mi": {
+    "2023": 205.5,
+    "2024": 215.2
+  },
+  "glosa_qualquer_pct": {
+    "2023": 5.57,
+    "2024": 5.84
+  },
+  "glosa_relevante_pct": {
+    "2023": 0.87,
+    "2024": 0.96
+  },
+  "glosa_relevante_n": {
+    "2023": 1530,
+    "2024": 1684
+  },
+  "glosa_mediana_reais": 11.7,
+  "valor_desc": {
+    "count": 174669.0,
+    "mean": 1231.81,
+    "std": 3602.53,
+    "min": 0.01,
+    "25%": 100.0,
+    "50%": 223.16,
+    "75%": 475.0,
+    "max": 209948.0
+  },
+  "outliers_iqr_pct": 3.07,
+  "glosa_rel_em_outliers_pct": 2.78,
+  "glosa_rel_fora_outliers_pct": 0.91,
+  "pct_forn_novo_2024": 12.52,
+  "pct_dup_2024": 1.08,
+  "pct_fds_2024": 14.49,
+  "pct_pf_2024": 1.06,
+  "glosa_por_atributo": {
+    "forn_novo": {
+      "com": 0.54,
+      "sem": 1.03,
+      "pct_linhas": 12.52
+    },
+    "pessoa_fisica": {
+      "com": 0.27,
+      "sem": 0.97,
+      "pct_linhas": 1.06
+    },
+    "valor_redondo": {
+      "com": 0.55,
+      "sem": 1.07,
+      "pct_linhas": 19.86
+    },
+    "fim_de_semana": {
+      "com": 1.0,
+      "sem": 0.96,
+      "pct_linhas": 14.49
+    },
+    "data_ausente": {
+      "com": 0.0,
+      "sem": 1.02,
+      "pct_linhas": 5.9
+    },
+    "recibo": {
+      "com": 1.38,
+      "sem": 0.86,
+      "pct_linhas": 20.39
+    },
+    "duplicada": {
+      "com": 1.17,
+      "sem": 0.96,
+      "pct_linhas": 1.08
+    }
+  }
+}

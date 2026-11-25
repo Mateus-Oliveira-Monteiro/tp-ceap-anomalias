@@ -1,0 +1,14 @@
+{
+  "Isolation Forest": {
+    "jaccard_top1_medio": 0.75,
+    "jaccard_top1_min": 0.719
+  },
+  "LOF": {
+    "jaccard_top1_medio": 0.649,
+    "jaccard_top1_min": 0.606
+  },
+  "One-Class SVM": {
+    "jaccard_top1_medio": 0.46,
+    "jaccard_top1_min": 0.443
+  }
+}

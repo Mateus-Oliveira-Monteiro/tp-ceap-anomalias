@@ -1,0 +1,6 @@
+,Isolation Forest,LOF,One-Class SVM,Ensemble,Regra z-score
+Isolation Forest,1.0,0.402,0.586,0.783,0.397
+LOF,0.402,1.0,0.698,0.833,0.343
+One-Class SVM,0.586,0.698,1.0,0.904,0.322
+Ensemble,0.783,0.833,0.904,1.0,0.418
+Regra z-score,0.397,0.343,0.322,0.418,1.0
